@@ -9,7 +9,7 @@ const portfolio = {
         "nome": "Marlisson Veiga",
         "cargo": "Estudante de Tecnologia | Desenvolvedor(a)",
         "resumo": ".",
-        "foto": "./assets/unnamed.png",
+        "foto": "../assets/unnamed.jpg",
         "links": [
             {
                 "rotulo": "GitHub",
