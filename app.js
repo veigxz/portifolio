@@ -8,7 +8,7 @@ const portfolio = {
     "perfil": {
         "nome": "Marlisson Veiga",
         "cargo": "Estudante de Tecnologia | Desenvolvedor(a)",
-        "resumo": ".",
+        "resumo": "...",
         "foto": "../assets/unnamed.jpg",
         "links": [
             {
@@ -26,7 +26,7 @@ const portfolio = {
             "id": "sobre",
             "titulo": "Sobre mim",
             "tipo": "texto",
-            "conteudo": "Escreva aqui um parágrafo contando sua trajetória, interesses e o que você busca na área de tecnologia."
+            "conteudo": "..."
         },
         {
             "id": "habilidades",
